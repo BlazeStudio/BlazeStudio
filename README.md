@@ -27,7 +27,7 @@
 - 🏦 **2+ года** в **FinTech / InsurTech** (актуарные расчёты для НПФ, страховых и банков)  
 - 📊 Глубоко погружён в **data-инженерию** (Polars / DuckDB / Pandas) и инфраструктуру (Docker / Kubernetes)  
 - 🤖 Разворачиваю локальные **LLM** и строю на них **RAG** и **AI-агентов** для внутренних процессов   
-- 🚀 Запустил и поддерживаю [**HH-Auto-Response**](https://github.com/BlazeStudio/HH-Auto-Response)  
+- 🚀 Запустил и поддерживаю [**Job-Auto-Response**](https://github.com/BlazeStudio/Job-Auto-Response)  
 - 🎓 **РУТ (МИИТ)** — Управление информационными процессами, выпуск 2027  
 
 ---
@@ -90,19 +90,19 @@
 
 ---
 
-### ⭐ Самый популярный проект — [HH-Auto-Response](https://github.com/BlazeStudio/HH-Auto-Response)
+### ⭐ Самый популярный проект — [Job-Auto-Response](https://github.com/BlazeStudio/Job-Auto-Response)
 
-<a href="https://github.com/BlazeStudio/HH-Auto-Response/stargazers" target="_blank" rel="noopener noreferrer">
-  <img src="https://img.shields.io/github/stars/BlazeStudio/HH-Auto-Response?style=for-the-badge&logo=github&label=Stars&color=FFD700" alt="GitHub stars">
+<a href="https://github.com/BlazeStudio/Job-Auto-Response/stargazers" target="_blank" rel="noopener noreferrer">
+  <img src="https://img.shields.io/github/stars/BlazeStudio/Job-Auto-Response?style=for-the-badge&logo=github&label=Stars&color=FFD700" alt="GitHub stars">
 </a>
-<a href="https://github.com/BlazeStudio/HH-Auto-Response/releases/latest" target="_blank" rel="noopener noreferrer">
-  <img src="https://img.shields.io/github/v/release/BlazeStudio/HH-Auto-Response?style=for-the-badge&label=Release&color=2563EB" alt="Latest release">
+<a href="https://github.com/BlazeStudio/Job-Auto-Response/releases/latest" target="_blank" rel="noopener noreferrer">
+  <img src="https://img.shields.io/github/v/release/BlazeStudio/Job-Auto-Response?style=for-the-badge&label=Release&color=2563EB" alt="Latest release">
 </a>
 <img src="https://img.shields.io/badge/Windows_%7C_macOS_%7C_Linux_%7C_Docker-0078D6?style=for-the-badge" alt="Platforms">
 
-Десктоп-приложение, которое само откликается на вакансии hh.ru: проходит выдачу страница за страницей, пишет сопроводительное письмо под конкретную вакансию, заполняет анкеты работодателей по резюме и разбирает чаты с отказами. Живых рекрутеров, приглашения и всё про документы и деньги оставляет человеку.
+Десктоп-приложение, которое само откликается на вакансии: проходит выдачу страница за страницей, пишет сопроводительное письмо под конкретную вакансию, заполняет анкеты работодателей по резюме и разбирает чаты с отказами. Живых рекрутеров, приглашения и всё про документы и деньги оставляет человеку.
 
-- 🔎 Все фильтры поиска hh плюс свои; настройки заполняются одной ссылкой с сайта
+- 🔎 Все фильтры поиска Job плюс свои; настройки заполняются одной ссылкой с сайта
 - 🤖 Нейросеть на выбор: OpenRouter, DeepSeek или локальная Ollama
 - 🧾 Технологии, зарплату и сроки выхода берёт из резюме и настроек, а не придумывает
 - 📦 Сборки под Windows, macOS, Linux и Docker, обновляется само из релизов GitHub
